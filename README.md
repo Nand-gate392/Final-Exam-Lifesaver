@@ -1,0 +1,2 @@
+# Final-Exam-Lifesaver
+一份将大学期末考试划重点的录音稿转换为简明的PDF文档的WorkBuddy提示词
